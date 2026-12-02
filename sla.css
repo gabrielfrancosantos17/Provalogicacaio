@@ -1,0 +1,22 @@
+html{
+    background-color: rgb(240, 102, 102);
+}
+body{
+    h1{
+        background-color: rgb(172, 230, 210);
+        border-radius: 5px;
+        text-align: center;
+        border: 2px;
+    }
+}
+button {
+    border-radius: 10px;
+   align-items: center;
+    text-align: center;
+    border: 2px;
+}
+#texto\ q\ muda {
+    background-color: chartreuse;
+    border: 2px;
+    border-radius: 5px;
+}
